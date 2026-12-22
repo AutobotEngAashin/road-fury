@@ -1,0 +1,28 @@
+{
+  "name": "road-fury",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Photorealistic 3D browser Road Rash motorcycle combat racing game with single-player CPU rivals and WebSocket multiplayer.",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "server": "tsx server/index.ts",
+    "start": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "test": "tsx --test tests/raceSim.test.ts tests/multiplayer.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/chakra-petch": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "three": "^0.188.0",
+    "tsx": "^4.19.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

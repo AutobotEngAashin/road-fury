@@ -1,0 +1,26 @@
+All 3D models, HDRIs, and PBR textures in Road Fury are Creative Commons Zero (CC0 1.0 Public Domain):
+
+1. HDRI Environments (public/hdri/):
+   Sourced from Poly Haven (https://polyhaven.com) — CC0 1.0 Public Domain
+   - coast_sky.hdr (kloofendal_48d_partly_cloudy_puresky 1k)
+   - alpine.hdr    (hausdorf_clear_sky 1k)
+   - dusk.hdr      (industrial_sunset_02_puresky 1k)
+
+2. Photographic PBR Texture Sets (public/pbr/):
+   Sourced from Poly Haven (https://polyhaven.com) — CC0 1.0 Public Domain
+   - asphalt_diff/nor/rough.jpg  (asphalt_05 1k)
+   - grass_diff/nor/rough.jpg    (aerial_grass_rock 1k)
+   - rock_diff/nor/rough.jpg     (aerial_rocks_02 1k)
+
+3. Photoscanned 3D Environment Models (public/models/):
+   Sourced from Poly Haven (https://polyhaven.com) — CC0 1.0 Public Domain
+   - island_tree.glb (island_tree_01)
+   - fir_tree.glb    (fir_tree_01)
+   - coast_rock.glb  (coast_rocks_01)
+   - boulder.glb     (boulder_01)
+   - barrier.glb     (concrete_road_barrier)
+   - barrel.glb      (Barrel_01)
+
+4. 3D Vehicle Models (public/models/):
+   Sourced from mintdotgg/free-3d-models (https://github.com/mintdotgg/free-3d-models) — CC0 1.0 Public Domain
+   (Optimized with Meshopt + WebP; see public/models/LICENSE.txt for full list.)
