@@ -1,0 +1,22 @@
+All 3D vehicle models (*.glb) in this folder are sourced from:
+https://github.com/mintdotgg/free-3d-models (mint.gg)
+
+License: Creative Commons Zero v1.0 Universal (CC0 1.0 Public Domain)
+Commercial use, modification, and distribution permitted with no attribution required.
+
+Included assets:
+- street400.glb  (naked-street-motorcycle)
+- apexR6.glb     (red-sport-bike-motorcycle)
+- viperH2.glb    (blue-sport-bike-motorcycle)
+- phantomGT.glb  (superbike)
+- sedan.glb      (blue-sedan-car)
+- coupe.glb      (yellow-sports-car)
+- suv.glb        (black-suv)
+- bus.glb        (blue-intercity-coach-bus)
+- semi.glb       (semi-truck-with-trailer)
+- police.glb      (black-and-white-police-car)
+- chopper.glb     (chopper-motorcycle)        https://cdn.mint.gg/owned-artifacts/96974d367c394c258806eae2e773eb6dccefe81b6183ab85b988cfa04544de9b
+- akiraX.glb      (cyberpunk-motorcycle)      https://cdn.mint.gg/owned-artifacts/e904eae9866968519aebc818d1a02e2cb0021a2de4611063c1d948ea075a5c2b
+- palm.glb        (low-poly-beach-palm)       https://cdn.mint.gg/owned-artifacts/c02bf4404ec18f36cf26d0784aa59c135700dc053d538d47d003fa6862eec6e6
+- pine.glb        (low-poly-pine-tree)        https://cdn.mint.gg/owned-artifacts/998ca0fed02b26a5572b540ae9c427373f8477582da1ead31405d5e759834ed2
+- streetlight.glb (modern-led-street-light)   https://cdn.mint.gg/owned-artifacts/703e16a74558afc89526d022c382d0874b5f8f32187a87169b01bb7d7943376d
